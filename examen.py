@@ -188,3 +188,16 @@ def main():
                 min = int(input("Ingrese multa minima: "))
                 max = int(input("Ingrese multa maxima: "))
                 busqueda_multa(min,max)
+            case 3:
+                codigo = input("Ingrese codigo del libro: ")
+                multa = int(input("Ingrese nueva multa: "))
+                actualizar_multa(codigo,multa)
+            case 4:
+                agregar_libro(libros)
+            case 5:
+                codigo = input("Ingrese codigo del libro a eliminar: ")
+                eliminar_libro(codigo)
+            case 6:
+                print("Programa finalizado.")
+                break
+main()
